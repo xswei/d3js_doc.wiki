@@ -22,28 +22,6 @@
 
 如果要使用某个固定的版本，则考虑[CNDJS](https://cdnjs.com/libraries/d3) 或[ unpkg](https://unpkg.com/d3/)
 
-D3基于[ES2015 modules](http://www.2ality.com/2014/09/es6-modules-final.html)开发。 可以使用Roolup, webpack或者其他你偏爱的打包工具进行构建。在一个符合ES2015的应用中导入D3或者D3的某些模块:
-
-```js
-import {scaleLinear} from "d3-scale";
-```
-
-或者导入D3的全部功能并且设置命名空间 (这里是 `d3`):
-
-```js
-import * as d3 from "d3";
-```
-
-在Node环境中:
-
-```js
-var d3 = require("d3");
-```
-
-你也可以导入多个模块然后将这些模块集合到`d3`对象中，此时使用 [Object.assign](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign):
-
-```js
-var d3 = Object.assign({}, require("d3-format"), require("d3-geo"), require("d3-geo-projection"));
 ```
 ## 支持环境
 
@@ -66,7 +44,6 @@ var document = jsdom.jsdom(),
 
 ```js
 npm install -g http-server
-
 ```
 
 运行:
