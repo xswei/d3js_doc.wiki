@@ -2,7 +2,7 @@
 
 ## 安装
 
-如果使用`npm`，则可以通过`npm install d3`来安装。此外还可以下载[最新版](https://unpkg.com/d3/build/)，最新版支持AMD、CommonJS以及vanilla环境。你也可以直接从 [d3js.org](https://d3js.org), [CDNJS](https://cdnjs.com/libraries/d3), 或者 [unpkg](https://unpkg.com/d3/) 加载。比如:
+如果使用`npm`，则可以通过`npm install d3`来安装。如果使用 `Yarn` 则通过 `yarn add d3` 来安装. 此外还可以下载[最新版](https://unpkg.com/d3/build/)，最新版构建支持 `AMD`、`CommonJS` 以及 `vanilla` 环境。你也可以直接从 [d3js.org](https://d3js.org), [CDNJS](https://cdnjs.com/libraries/d3), 或者 [unpkg](https://unpkg.com/d3/) 加载。比如:
 
 ```html
 <script src="https://d3js.org/d3.v4.js"></script>
@@ -14,19 +14,19 @@
 <script src="https://d3js.org/d3.v4.min.js"></script>
 ```
 
-你也可以单独使用d3中的某个模块，比如单独使用[d3-selection](https://github.com/d3/d3-selection)：
+你也可以单独使用 `d3` 中的某个模块，比如单独使用[d3-selection](https://github.com/d3/d3-selection)：
 
 ```html
 <script src="https://d3js.org/d3-selection.v1.min.js"></script>
 ```
 
-如果要使用某个固定的版本，则考虑[CNDJS](https://cdnjs.com/libraries/d3) 或[ unpkg](https://unpkg.com/d3/)
+如果要使用某个固定的版本，则考虑 [CNDJS](https://cdnjs.com/libraries/d3) 或 [unpkg](https://unpkg.com/d3/)
 
 ## 支持环境
 
-D3支持“现代”浏览器，也就是除IE8及以下的浏览器。D3经过了Firefox，Chrome，Safari，Opera，IE9 +，Android和iOS的测试，D3的一部分功能能在旧版的浏览器中运行，因为D3的核心功能对浏览器的要求比较低：和 [W3C DOM](http://www.w3.org/DOM/) API。D3使用 Level 1级[Selectors API](http://www.w3.org/TR/selectors-api/)，但是可以通过预先加载[Sizzle](http://sizzlejs.com/)来实现兼容。现代浏览器对[SVG](http://www.w3.org/TR/SVG/)和[CSS3 Transition](http://www.w3.org/TR/css3-transitions/) 的支持比较好。所以D3不支持更低级别的浏览器，如果你的浏览器不支持这些标准，那么对不起了，老铁。
+D3 5+ 支持最新浏览器，比如 Chrome，Edge，Firefox 以及 Safari。D3 4以及之的版本支持 IE 9 以上的版本。D3 的一部分功能能在旧版的浏览器中运行，因为 D3 的核心功能对浏览器的要求比较低。例如 d3-selection 使用 Level 1 级 [Selectors API](http://www.w3.org/TR/selectors-api/)，但是可以通过预先加载[Sizzle](http://sizzlejs.com/)来实现兼容。现代浏览器对 [SVG](http://www.w3.org/TR/SVG/)和 [CSS3 Transition](http://www.w3.org/TR/css3-transitions/) 的支持比较好。所以D3不支持更低级别的浏览器，如果你的浏览器不支持这些标准，那么对不起了，老铁。
 
-D3也可以运行在[Node](http://nodejs.org/) 和 [Web workers](http://www.whatwg.org/specs/web-apps/current-work/multipage/workers.html)中. 在 Node 环境中使用 DOM 的时候，必须要提供自己的 DOM 实现。推荐使用[JSDOM](https://github.com/tmpvar/jsdom)，为了避免定义全局 `document`，建议将DOM传递给 d3.select 或者将 NodeList 传递给 d3.selectAll,如下：
+D3也可以运行在 [Node](http://nodejs.org/) 和 [Web workers](http://www.whatwg.org/specs/web-apps/current-work/multipage/workers.html) 中. 在 Node 环境中使用 DOM 的时候，必须要提供自己的 DOM 实现。推荐使用 [JSDOM](https://github.com/tmpvar/jsdom)，为了避免定义全局 `document`，建议将 DOM 传递给 d3.select 或者将 NodeList 传递给 d3.selectAll,如下：
 
 ```js
 var d3 = require("d3"),
@@ -40,7 +40,7 @@ var document = jsdom.jsdom(),
 ```js
 import * as d3 from "d3";
 ```
-如果你不想导入全部模块，则分配命名空间的时候要和`d3`进行区分:
+如果你不想导入全部模块，则分配命名空间的时候要和 `d3` 进行区分:
 
 ```js
 import * as d3 from "d3";
@@ -53,7 +53,7 @@ import {select, selectAll} from "d3-selection";
 import {geoPath} from "d3-geo";
 import {geoPatterson} from "d3-geo-projection";
 ```
-如果你使用打包工具，则确保已经配置好正确的入口，可以参考[resolve.mainFields](https://webpack.js.org/configuration/resolve/#resolve-mainfields)
+如果你使用打包工具，则确保已经配置好正确的入口，可以参考 [resolve.mainFields](https://webpack.js.org/configuration/resolve/#resolve-mainfields)
 
 ## 本地开发
 
